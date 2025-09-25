@@ -1,0 +1,33 @@
+# Lazy.nvim plugin directory
+lazy-lock.json
+
+# Neovim swap files
+*.swp
+*.swo
+*~
+
+# Neovim session files
+Session.vim
+.session
+
+# Neovim undo files
+*.un~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Log files
+*.log
+
+# LSP logs
+lsp.log
